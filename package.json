@@ -1,0 +1,27 @@
+{
+  "name": "solar-company",
+  "version": "0.1.0",
+  "description": "A solar company website",
+  "main": "./assets/js/main.js",
+  "scripts": {
+    "w": "tailwindcss -i ./assets/css/style.css -o ./assets/dist/style.css --watch",
+    "b": "tailwindcss -i ./assets/css/style.css -o ./assets/dist/style.css --build",
+  },
+  "keywords": [
+    "Doc_Apoi",
+    "doctors",
+    "doctor",
+    "telemedicine",
+    "online",
+    "appointment",
+    "smart doctor"
+  ],
+  "author": "Katungi Yassin",
+  "license": "ISC",
+  "packageManager": "pnpm@10.24.0",
+  "devDependencies": {
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18"
+  }
+}

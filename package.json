@@ -5,7 +5,7 @@
   "main": "./assets/js/main.js",
   "scripts": {
     "w": "tailwindcss -i ./assets/css/style.css -o ./assets/dist/style.css --watch",
-    "b": "tailwindcss -i ./assets/css/style.css -o ./assets/dist/style.css --build",
+    "b": "tailwindcss -i ./assets/css/style.css -o ./assets/dist/style.css --build"
   },
   "keywords": [
     "Doc_Apoi",

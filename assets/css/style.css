@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --w: #FFFCF9;
+  --d: #191503;
+  --t: #79736D;
+  --g: #37DF10;
+  --o: #BCDF07;
+
+  --x: 5vw;
+  --y: 3.5rem;
+}
